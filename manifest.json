@@ -1,0 +1,39 @@
+{
+	"format_version": 2,
+	"header": {
+		"description": "persona viewer simple thing i guess",
+		"name": "Persona Viewer for zeromrja",
+		"uuid": "74a6aecd-caf5-4aa7-a7ec-474890e9566b",
+		"version": [1, 0, 0],
+		"min_engine_version": [1, 21, 0]
+	},
+	"modules": [
+		{
+			"description": "idc about this description",
+			"type": "data",
+			"uuid": "b36bb4e2-9fb4-4c46-8f17-b960028decee",
+			"version": [1, 0, 0]
+		},
+		{
+			"type": "script",
+			"language": "javascript",
+			"entry": "scripts/index.js",
+			"uuid": "3820f81d-607c-4823-a02d-acc38cd3cd71",
+			"version": [1, 0, 0]
+		}
+	],
+	"dependencies": [
+		{
+		    "module_name": "@minecraft/server-gametest",
+		    "version": "1.0.0-beta"
+		},
+		{
+			"module_name": "@minecraft/server",
+			"version": "beta"
+		},
+		{
+        	"module_name": "@minecraft/server-ui",
+        	"version": "beta"
+    	}
+	]
+}
