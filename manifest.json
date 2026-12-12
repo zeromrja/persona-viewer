@@ -1,39 +1,24 @@
 {
-	"format_version": 2,
-	"header": {
-		"description": "persona viewer simple thing i guess",
-		"name": "Persona Viewer for zeromrja",
-		"uuid": "74a6aecd-caf5-4aa7-a7ec-474890e9566b",
-		"version": [1, 0, 0],
-		"min_engine_version": [1, 21, 0]
-	},
-	"modules": [
-		{
-			"description": "idc about this description",
-			"type": "data",
-			"uuid": "b36bb4e2-9fb4-4c46-8f17-b960028decee",
-			"version": [1, 0, 0]
-		},
-		{
-			"type": "script",
-			"language": "javascript",
-			"entry": "scripts/index.js",
-			"uuid": "3820f81d-607c-4823-a02d-acc38cd3cd71",
-			"version": [1, 0, 0]
-		}
-	],
-	"dependencies": [
-		{
-		    "module_name": "@minecraft/server-gametest",
-		    "version": "1.0.0-beta"
-		},
-		{
-			"module_name": "@minecraft/server",
-			"version": "beta"
-		},
-		{
-        	"module_name": "@minecraft/server-ui",
-        	"version": "beta"
-    	}
-	]
+  "format_version": 2,
+  "header": {
+    "name": "Bots Simulados",
+    "description": "Crea jugadores simulados con skins persona",
+    "uuid": "66c3e6ae-bc01-4e49-8ccc-7f3d25590c76",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 100]
+  },
+  "modules": [
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "d49f90d2-440f-4a43-8c9c-8624b049e8ff",
+      "version": [1, 0, 0],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    { "module_name": "@minecraft/server", "version": "2.0.0" },
+    { "module_name": "@minecraft/server-ui", "version": "2.0.0" },
+    { "module_name": "@minecraft/server-gametest", "version": "1.0.0-beta" }
+  ]
 }
